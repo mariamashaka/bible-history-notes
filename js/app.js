@@ -42,13 +42,13 @@ function home() {
     el('h1', { textContent:'Мои заметки по Библии' }),
     el('div', { textContent:`Книг сделано: ${done} из 66. Серые не начаты, синие в работе, зелёные готовы.` }),
     row(last && btn('Ты остановилась на: ' + byId[last[1]].name, () => go('#b/' + last[1]), 'main'),
-        btn('Лента времени', () => go('#time'))),
+        btn('Лента времени', () => go('#time')), btn('Обзор', () => go('#over'))),
     ...sections.flatMap(s => [
       el('h2', { textContent:s.section }),
       el('div', { className:'grid' }, ...s.books.map(b => btn(b.name, () => go('#b/' + b.id), 'book ' + status(b.id))))
     ]),
     el('h2', { textContent:'Копия' }),
-    row(btn('Скачать все заметки', backup), btn('Выйти', async () => { await db.signOut(); location.reload(); }))
+    row(btn('Скачать все заметки', backup), btn('Загрузить из файла', pickFile), btn('Выйти', async () => { await db.signOut(); location.reload(); }))
   );
 }
 
@@ -56,6 +56,35 @@ function backup() {
   const blob = new Blob([JSON.stringify({ books:Object.values(books), notes }, null, 1)], { type:'application/json' });
   const a = el('a', { href:URL.createObjectURL(blob), download:`bible-notes-${new Date().toISOString().slice(0,10)}.json` });
   document.body.append(a); a.click(); a.remove();
+}
+
+function pickFile() {
+  const f = el('input', { type:'file', accept:'.json,application/json' });
+  f.onchange = guard(async () => {
+    const data = JSON.parse(await f.files[0].text());
+    if (!Array.isArray(data.books) || !Array.isArray(data.notes)) throw new Error('это не файл заметок');
+    for (const b of data.books) {
+      const old = books[b.book_id];
+      // если карточку уже правили в приложении, её поля не затираются
+      const card = old && old.updated_at ? { ...b.card, ...old.card } : { ...(old && old.card), ...b.card };
+      const next = old ? { ...old, card } : { checks:{}, chapters:[], updated_at:null, ...b };
+      await db.saveBook(next);
+      books[b.book_id] = next;
+    }
+    for (const n of data.notes) {
+      if (notes.some(x => x.id === n.id)) continue;
+      notes.push(await db.saveNote({ updated_at:new Date().toISOString(), ...n }));
+    }
+    alert('Загружено');
+    draw();
+  });
+  f.click();
+}
+
+function overview() {
+  const text = bookRow('_overview').card.general || 'Пока пусто.';
+  show(row(btn('← Все книги', () => go('#'))), el('h1', { textContent:'Обзор' }),
+    el('div', { className:'card', textContent:text, style:'white-space:pre-wrap' }));
 }
 
 function timeline() {
@@ -164,6 +193,7 @@ function draw() {
   const [page, id] = location.hash.slice(1).split('/');
   if (page === 'b' && byId[id]) book(id);
   else if (page === 'time') timeline();
+  else if (page === 'over') overview();
   else home();
 }
 
@@ -172,7 +202,7 @@ onhashchange = () => { if (ready) { draw(); scrollTo(0, 0); } };
 
 async function start() {
   if (!sections.length) {
-    sections = await (await fetch('data/books.json')).json();
+    sections = await (await fetch('data/books.json?v=2')).json();
     sections.forEach(s => s.books.forEach(b => { byId[b.id] = b; }));
   }
   if (!await db.session()) return login();
