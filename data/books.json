@@ -5,29 +5,41 @@
    {
     "id": "GEN",
     "name": "Бытие",
-    "ch": 50
+    "ch": 50,
+    "sw": "Mwanzo",
+    "en": "Genesis"
    },
    {
     "id": "EXO",
     "name": "Исход",
-    "ch": 40
+    "ch": 40,
+    "sw": "Kutoka",
+    "en": "Exodus"
    },
    {
     "id": "LEV",
     "name": "Левит",
-    "ch": 27
+    "ch": 27,
+    "sw": "Mambo ya Walawi",
+    "en": "Leviticus"
    },
    {
     "id": "NUM",
     "name": "Числа",
-    "ch": 36
+    "ch": 36,
+    "sw": "Hesabu",
+    "en": "Numbers"
    },
    {
     "id": "DEU",
     "name": "Второзаконие",
-    "ch": 34
+    "ch": 34,
+    "sw": "Kumbukumbu la Torati",
+    "en": "Deuteronomy"
    }
-  ]
+  ],
+  "sw": "Torati",
+  "en": "Torah"
  },
  {
   "section": "Исторические книги",
@@ -35,64 +47,90 @@
    {
     "id": "JOS",
     "name": "Иисус Навин",
-    "ch": 24
+    "ch": 24,
+    "sw": "Yoshua",
+    "en": "Joshua"
    },
    {
     "id": "JDG",
     "name": "Судьи",
-    "ch": 21
+    "ch": 21,
+    "sw": "Waamuzi",
+    "en": "Judges"
    },
    {
     "id": "RUT",
     "name": "Руфь",
-    "ch": 4
+    "ch": 4,
+    "sw": "Ruthu",
+    "en": "Ruth"
    },
    {
     "id": "1SA",
     "name": "1 Царств",
-    "ch": 31
+    "ch": 31,
+    "sw": "1 Samweli",
+    "en": "1 Samuel"
    },
    {
     "id": "2SA",
     "name": "2 Царств",
-    "ch": 24
+    "ch": 24,
+    "sw": "2 Samweli",
+    "en": "2 Samuel"
    },
    {
     "id": "1KI",
     "name": "3 Царств",
-    "ch": 22
+    "ch": 22,
+    "sw": "1 Wafalme",
+    "en": "1 Kings"
    },
    {
     "id": "2KI",
     "name": "4 Царств",
-    "ch": 25
+    "ch": 25,
+    "sw": "2 Wafalme",
+    "en": "2 Kings"
    },
    {
     "id": "1CH",
     "name": "1 Паралипоменон",
-    "ch": 29
+    "ch": 29,
+    "sw": "1 Mambo ya Nyakati",
+    "en": "1 Chronicles"
    },
    {
     "id": "2CH",
     "name": "2 Паралипоменон",
-    "ch": 36
+    "ch": 36,
+    "sw": "2 Mambo ya Nyakati",
+    "en": "2 Chronicles"
    },
    {
     "id": "EZR",
     "name": "Ездра",
-    "ch": 10
+    "ch": 10,
+    "sw": "Ezra",
+    "en": "Ezra"
    },
    {
     "id": "NEH",
     "name": "Неемия",
-    "ch": 13
+    "ch": 13,
+    "sw": "Nehemia",
+    "en": "Nehemiah"
    },
    {
     "id": "EST",
     "name": "Есфирь",
-    "ch": 10
+    "ch": 10,
+    "sw": "Esta",
+    "en": "Esther"
    }
-  ]
+  ],
+  "sw": "Vitabu vya Historia",
+  "en": "Historical books"
  },
  {
   "section": "Большие пророки",
@@ -100,29 +138,41 @@
    {
     "id": "ISA",
     "name": "Исаия",
-    "ch": 66
+    "ch": 66,
+    "sw": "Isaya",
+    "en": "Isaiah"
    },
    {
     "id": "JER",
     "name": "Иеремия",
-    "ch": 52
+    "ch": 52,
+    "sw": "Yeremia",
+    "en": "Jeremiah"
    },
    {
     "id": "LAM",
     "name": "Плач Иеремии",
-    "ch": 5
+    "ch": 5,
+    "sw": "Maombolezo",
+    "en": "Lamentations"
    },
    {
     "id": "EZK",
     "name": "Иезекииль",
-    "ch": 48
+    "ch": 48,
+    "sw": "Ezekieli",
+    "en": "Ezekiel"
    },
    {
     "id": "DAN",
     "name": "Даниил",
-    "ch": 12
+    "ch": 12,
+    "sw": "Danieli",
+    "en": "Daniel"
    }
-  ]
+  ],
+  "sw": "Manabii Wakubwa",
+  "en": "Major prophets"
  },
  {
   "section": "Малые пророки",
@@ -130,64 +180,90 @@
    {
     "id": "HOS",
     "name": "Осия",
-    "ch": 14
+    "ch": 14,
+    "sw": "Hosea",
+    "en": "Hosea"
    },
    {
     "id": "JOL",
     "name": "Иоиль",
-    "ch": 3
+    "ch": 3,
+    "sw": "Yoeli",
+    "en": "Joel"
    },
    {
     "id": "AMO",
     "name": "Амос",
-    "ch": 9
+    "ch": 9,
+    "sw": "Amosi",
+    "en": "Amos"
    },
    {
     "id": "OBA",
     "name": "Авдий",
-    "ch": 1
+    "ch": 1,
+    "sw": "Obadia",
+    "en": "Obadiah"
    },
    {
     "id": "JON",
     "name": "Иона",
-    "ch": 4
+    "ch": 4,
+    "sw": "Yona",
+    "en": "Jonah"
    },
    {
     "id": "MIC",
     "name": "Михей",
-    "ch": 7
+    "ch": 7,
+    "sw": "Mika",
+    "en": "Micah"
    },
    {
     "id": "NAM",
     "name": "Наум",
-    "ch": 3
+    "ch": 3,
+    "sw": "Nahumu",
+    "en": "Nahum"
    },
    {
     "id": "HAB",
     "name": "Аввакум",
-    "ch": 3
+    "ch": 3,
+    "sw": "Habakuki",
+    "en": "Habakkuk"
    },
    {
     "id": "ZEP",
     "name": "Софония",
-    "ch": 3
+    "ch": 3,
+    "sw": "Sefania",
+    "en": "Zephaniah"
    },
    {
     "id": "HAG",
     "name": "Аггей",
-    "ch": 2
+    "ch": 2,
+    "sw": "Hagai",
+    "en": "Haggai"
    },
    {
     "id": "ZEC",
     "name": "Захария",
-    "ch": 14
+    "ch": 14,
+    "sw": "Zekaria",
+    "en": "Zechariah"
    },
    {
     "id": "MAL",
     "name": "Малахия",
-    "ch": 4
+    "ch": 4,
+    "sw": "Malaki",
+    "en": "Malachi"
    }
-  ]
+  ],
+  "sw": "Manabii Wadogo",
+  "en": "Minor prophets"
  },
  {
   "section": "Поэтика, философия",
@@ -195,29 +271,41 @@
    {
     "id": "JOB",
     "name": "Иов",
-    "ch": 42
+    "ch": 42,
+    "sw": "Ayubu",
+    "en": "Job"
    },
    {
     "id": "PSA",
     "name": "Псалтирь",
-    "ch": 150
+    "ch": 150,
+    "sw": "Zaburi",
+    "en": "Psalms"
    },
    {
     "id": "PRO",
     "name": "Притчи",
-    "ch": 31
+    "ch": 31,
+    "sw": "Mithali",
+    "en": "Proverbs"
    },
    {
     "id": "ECC",
     "name": "Екклесиаст",
-    "ch": 12
+    "ch": 12,
+    "sw": "Mhubiri",
+    "en": "Ecclesiastes"
    },
    {
     "id": "SNG",
     "name": "Песнь песней",
-    "ch": 8
+    "ch": 8,
+    "sw": "Wimbo Ulio Bora",
+    "en": "Song of Songs"
    }
-  ]
+  ],
+  "sw": "Ushairi na Hekima",
+  "en": "Poetry and wisdom"
  },
  {
   "section": "Евангелия",
@@ -225,24 +313,34 @@
    {
     "id": "MAT",
     "name": "От Матфея",
-    "ch": 28
+    "ch": 28,
+    "sw": "Mathayo",
+    "en": "Matthew"
    },
    {
     "id": "MRK",
     "name": "От Марка",
-    "ch": 16
+    "ch": 16,
+    "sw": "Marko",
+    "en": "Mark"
    },
    {
     "id": "LUK",
     "name": "От Луки",
-    "ch": 24
+    "ch": 24,
+    "sw": "Luka",
+    "en": "Luke"
    },
    {
     "id": "JHN",
     "name": "От Иоанна",
-    "ch": 21
+    "ch": 21,
+    "sw": "Yohana",
+    "en": "John"
    }
-  ]
+  ],
+  "sw": "Injili",
+  "en": "Gospels"
  },
  {
   "section": "Историческая книга",
@@ -250,9 +348,13 @@
    {
     "id": "ACT",
     "name": "Деяния",
-    "ch": 28
+    "ch": 28,
+    "sw": "Matendo ya Mitume",
+    "en": "Acts"
    }
-  ]
+  ],
+  "sw": "Kitabu cha Historia",
+  "en": "Book of history"
  },
  {
   "section": "Письма Павла",
@@ -260,74 +362,104 @@
    {
     "id": "GAL",
     "name": "Галатам",
-    "ch": 6
+    "ch": 6,
+    "sw": "Wagalatia",
+    "en": "Galatians"
    },
    {
     "id": "1TH",
     "name": "1 Фессалоникийцам",
-    "ch": 5
+    "ch": 5,
+    "sw": "1 Wathesalonike",
+    "en": "1 Thessalonians"
    },
    {
     "id": "2TH",
     "name": "2 Фессалоникийцам",
-    "ch": 3
+    "ch": 3,
+    "sw": "2 Wathesalonike",
+    "en": "2 Thessalonians"
    },
    {
     "id": "1CO",
     "name": "1 Коринфянам",
-    "ch": 16
+    "ch": 16,
+    "sw": "1 Wakorintho",
+    "en": "1 Corinthians"
    },
    {
     "id": "2CO",
     "name": "2 Коринфянам",
-    "ch": 13
+    "ch": 13,
+    "sw": "2 Wakorintho",
+    "en": "2 Corinthians"
    },
    {
     "id": "ROM",
     "name": "Римлянам",
-    "ch": 16
+    "ch": 16,
+    "sw": "Warumi",
+    "en": "Romans"
    },
    {
     "id": "PHP",
     "name": "Филиппийцам",
-    "ch": 4
+    "ch": 4,
+    "sw": "Wafilipi",
+    "en": "Philippians"
    },
    {
     "id": "COL",
     "name": "Колоссянам",
-    "ch": 4
+    "ch": 4,
+    "sw": "Wakolosai",
+    "en": "Colossians"
    },
    {
     "id": "EPH",
     "name": "Ефесянам",
-    "ch": 6
+    "ch": 6,
+    "sw": "Waefeso",
+    "en": "Ephesians"
    },
    {
     "id": "PHM",
     "name": "Филимону",
-    "ch": 1
+    "ch": 1,
+    "sw": "Filemoni",
+    "en": "Philemon"
    },
    {
     "id": "1TI",
     "name": "1 Тимофею",
-    "ch": 6
+    "ch": 6,
+    "sw": "1 Timotheo",
+    "en": "1 Timothy"
    },
    {
     "id": "TIT",
     "name": "Титу",
-    "ch": 3
+    "ch": 3,
+    "sw": "Tito",
+    "en": "Titus"
    },
    {
     "id": "2TI",
     "name": "2 Тимофею",
-    "ch": 4
+    "ch": 4,
+    "sw": "2 Timotheo",
+    "en": "2 Timothy"
    },
    {
     "id": "HEB",
     "name": "Евреям",
-    "ch": 13
+    "ch": 13,
+    "sw": "Waebrania",
+    "en": "Hebrews"
    }
-  ]
+  ],
+  "sw": "Nyaraka za Paulo",
+  "en": "Letters of Paul"
  },
  {
   "section": "Письма других апостолов",
@@ -335,39 +467,55 @@
    {
     "id": "JAS",
     "name": "Иакова",
-    "ch": 5
+    "ch": 5,
+    "sw": "Yakobo",
+    "en": "James"
    },
    {
     "id": "1PE",
     "name": "1 Петра",
-    "ch": 5
+    "ch": 5,
+    "sw": "1 Petro",
+    "en": "1 Peter"
    },
    {
     "id": "2PE",
     "name": "2 Петра",
-    "ch": 3
+    "ch": 3,
+    "sw": "2 Petro",
+    "en": "2 Peter"
    },
    {
     "id": "1JN",
     "name": "1 Иоанна",
-    "ch": 5
+    "ch": 5,
+    "sw": "1 Yohana",
+    "en": "1 John"
    },
    {
     "id": "2JN",
     "name": "2 Иоанна",
-    "ch": 1
+    "ch": 1,
+    "sw": "2 Yohana",
+    "en": "2 John"
    },
    {
     "id": "3JN",
     "name": "3 Иоанна",
-    "ch": 1
+    "ch": 1,
+    "sw": "3 Yohana",
+    "en": "3 John"
    },
    {
     "id": "JUD",
     "name": "Иуды",
-    "ch": 1
+    "ch": 1,
+    "sw": "Yuda",
+    "en": "Jude"
    }
-  ]
+  ],
+  "sw": "Nyaraka za Mitume wengine",
+  "en": "Other letters"
  },
  {
   "section": "Пророческая книга",
@@ -375,8 +523,12 @@
    {
     "id": "REV",
     "name": "Откровение",
-    "ch": 22
+    "ch": 22,
+    "sw": "Ufunuo",
+    "en": "Revelation"
    }
-  ]
+  ],
+  "sw": "Kitabu cha Unabii",
+  "en": "Book of prophecy"
  }
 ]

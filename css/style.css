@@ -30,3 +30,7 @@ summary{font-weight:700;padding:8px 0;cursor:pointer}
 .history{border-left-color:#8c2f24}.words{border-left-color:#1f5a45}
 .interp{border-left-color:#5b3a6e}.thought{border-left-color:#c78a12}
 .err{color:#a32020}
+.langs{display:flex;gap:8px;justify-content:flex-end}
+.langs button.on{background:var(--dark);color:#fff}
+.text{white-space:pre-wrap}
+.card.extra{border-style:dashed}
